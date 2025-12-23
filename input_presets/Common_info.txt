@@ -1,0 +1,5 @@
+Body:       Mass        Radius      
+
+Earth       6e24        6371e3
+Moon        7.35e22     1737e3 
+Sun         10e24       6.96e8

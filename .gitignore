@@ -1,0 +1,6 @@
+TODO.txt
+src/bin/
+.vscode/
+*.pyc
+DS_Store
+src/sim_env/
