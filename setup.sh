@@ -4,8 +4,6 @@ set -e
 
 # Change directory to the src folder
 cd src
-# Compile the main.cpp file into an executable named simulate in the bin directory
-g++ main.cpp -o bin/simulate
 # Create a Python virtual environment, trying python first then python3
 python -m venv sim_env || python3 -m venv sim_env
 # Activate the virtual environment
