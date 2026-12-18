@@ -118,7 +118,7 @@ void resolve_two(Particle *a, Particle *b, std::set<Particle *> &parts, double t
 
     // Calculate distance magnitude and force magnitude (gravitational minus electrostatic)
     double r_mag = sqrt(pow(deltas[0], 2) + pow(deltas[1], 2) + pow(deltas[2], 2));
-    double force_mag = ((G * b->MASS * a->MASS) - (K * a->charge * b->charge)) / (pow(r_mag, 2)); // is '-' correct?
+    double force_mag = ((G * b->MASS * a->MASS) - (K * a->charge * b->charge)) / (pow(r_mag, 2));
 
     // Calculate unit vector and apply accelerations
     std::vector<double> r(3);
