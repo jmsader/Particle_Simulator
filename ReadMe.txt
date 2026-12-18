@@ -1,5 +1,5 @@
 [] denotes text to be replaced
-Project must be compiled to be ran
+Project must be compiled to be run
 
 TO SETUP:
 ./setup.sh
@@ -16,13 +16,13 @@ OPTIONS:
 -m particle size mode (uniform or relative)
 
 INPUT FORMATTING (in SI units):
-[Name 1] [X Position 1] [Y Pos. 1] [Z Pos. 1] [X Velocity 1] [Y Velo. 1] [Z Velo. 2] [Mass 1] [Radius 1] [Charge 1]
+[Name 1] [X Position 1] [Y Pos. 1] [Z Pos. 1] [X Velocity 1] [Y Velo. 1] [Z Velo. 1] [Mass 1] [Radius 1] [Charge 1]
 .
 .
 .
 
 TROUBLESHOOTING:
-must have pip and python insatlled
+must have pip and python installed
 
-ADDITONAL INFO:
-There are common measurements found in 'input_presets/Common_info.txt" 
+ADDITIONAL INFO:
+There are common measurements found in 'input_presets/Common_info.txt' 
